@@ -1,0 +1,19 @@
+Photo credits
+=============
+
+blue-kota-stone-1000x1000.jpg - Provided by Anchliya Granite and Marbles.
+                                 Real photo of a blue Kota stone pathway
+                                 installation.
+
+The remaining photos are free-license stock photography (Unsplash License
+— free for commercial use, no attribution legally required, but credited
+here as good practice). They are NOT photos of Anchliya Granite and
+Marbles' own inventory or premises — replace them with real photos of
+your own slabs/showroom when you have them (see README.txt in this
+folder for shot recommendations).
+
+marble-white.jpg        - Photo by Augustine Wong on Unsplash
+marble-black.jpg        - Photo by Annie Spratt on Unsplash
+granite-grey.jpg        - Photo by Akbar Nemati on Unsplash
+sandstone.jpg           - Photo by Francis Nie on Unsplash (Antelope Canyon, AZ —
+                           used as a layered/warm-toned sandstone stand-in)
